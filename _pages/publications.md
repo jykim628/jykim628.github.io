@@ -42,5 +42,4 @@ Published
 
 Manuscript in Progress
 -----
-[1] **J Kim**, S Vuppala, J Jang\*. “Binding Determinants of Visfatin-Derived Peptides: Insights from alanine scanning, molecular dynamics, and MM-PBSA analyses"<img width="468" height="33" alt="image" src="https://github.com/user-attachments/assets/e28bc4ab-d9d4-4bec-baff-8cd2042eb924" />
-”.
+[1] **J Kim**, S Vuppala, J Jang\*. “Binding Determinants of Visfatin-Derived Peptides: Insights from alanine scanning, molecular dynamics, and MM-PBSA analyses".
