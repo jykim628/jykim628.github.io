@@ -42,4 +42,5 @@ Published
 
 Manuscript in Progress
 -----
-[1] **J Kim**, S Vuppala, J Jang\*. “Rational Design and Optimization of Visfatin-Derived Peptides via Computational Alanine Scanning and Free Energy Calculations”.
+[1] **J Kim**, S Vuppala, J Jang\*. “Binding Determinants of Visfatin-Derived Peptides: Insights from alanine scanning, molecular dynamics, and MM-PBSA analyses"<img width="468" height="33" alt="image" src="https://github.com/user-attachments/assets/e28bc4ab-d9d4-4bec-baff-8cd2042eb924" />
+”.
