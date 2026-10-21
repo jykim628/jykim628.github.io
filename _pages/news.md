@@ -64,11 +64,11 @@ Presented a poster on "Computational Approach to the Identification of Visfatin-
 
 February 2025
 -----
-Short-term research visit to Stevens Institute of Technology: Met with <a href="https://www.nanocipher.org/" target="_blank">Prof. Jacob R. Gissinger</a>, and explored reactive MD using REACTER protocol for polymer dynamics.
+Short-term academic visit to Stevens Institute of Technology: Met with <a href="https://www.nanocipher.org/" target="_blank">Prof. Jacob R. Gissinger</a>, and explored reactive MD using REACTER protocol for polymer dynamics.
 
 <div style="margin-bottom: 10px;"></div>
 
-Short-term research visit to UC Davis: Met with <a href="https://www.sahnlab.com/home" target="_blank">Prof. Surl-Hee (Shirley) Ahn</a>, and gain technical insights into advanced enhanced sampling methods (WE and ParGaMD) for MD simulations.
+Short-term academic visit to UC Davis: Met with <a href="https://www.sahnlab.com/home" target="_blank">Prof. Surl-Hee (Shirley) Ahn</a>, and gain technical insights into advanced enhanced sampling methods (WE and ParGaMD) for MD simulations.
 
 <div style="text-align: center;">
   <img src="{{ base_path }}/images/news/202502_UCDavis.jpg" width="60%">
@@ -103,7 +103,7 @@ Presented a poster on "Molecular Dynamics Simulation on the Growth of Methane Hy
 
 February 2024
 -----
-Short-term research visit to Suzhou University of Science and Technology, China: Met with Prof. Zhao Mengdi, and discussed on the comparative study of underwater adhesion mechanisms of mussel proteins (Pvfp-5β vs. Mfp-5).
+Short-term academic visit to Suzhou University of Science and Technology, China: Met with Prof. Zhao Mengdi, and discussed on the comparative study of underwater adhesion mechanisms of mussel proteins (Pvfp-5β vs. Mfp-5).
 
 <div style="margin-bottom: 20px;"></div>
 
