@@ -18,7 +18,7 @@ Education
 
 Work experience
 -----
-* **Research Associate**, Mar. 2026-
+* **Postdoctoral Research Associate**, Mar. 2026-
   * Pusan National University, Korea
   * Serving as a Technical Research Personnel (Alternative Military Service)
   * Deriving machine learning collective variables (ML-CVs) for rare-event sampling
