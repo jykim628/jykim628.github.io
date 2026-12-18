@@ -9,11 +9,6 @@ redirect_from:
 
 <div style="margin-bottom: 20px;"></div>
 
-📢 *I am currently seeking **postdoctoral opportunities starting in March 2027**.*
-<br>My research lies at the intersection of molecular dynamics simulations and machine learning.
-
-<div style="margin-bottom: 20px;"></div>
-
 I am a computational chemist specializing in **atomistic molecular dynamics simulations**, **enhanced sampling**, and **free energy landscape analysis** of complex molecular systems. My research interests include gas hydrate nucleation and growth, machine learning-assisted rare event sampling, and computational peptide design for biomolecular interactions.
 
 <div style="margin-bottom: 20px;"></div>
